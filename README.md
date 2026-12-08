@@ -13,7 +13,7 @@ Official smart contract and documentation repository for **MNCOIN**.
 ---
 
 ## 📄 Smart Contract
-The smart contract source code is fully verified and audited.
+The smart contract source code is publicly verified on BscScan. No independent third-party security audit report has been published at this time.
 - **Contract File**: [`MNCOIN.sol`](./MNCOIN.sol)
 - **Explorer Verification**: Verified on BscScan (Exact Match)
 
