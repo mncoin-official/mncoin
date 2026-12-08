@@ -34,9 +34,11 @@ The MNCOIN smart contract source code is publicly verified on BscScan.
 ---
 
 ## 🔗 Official Links & Resources
-- 🌐 **Website**: [mn8642coin.com](https://mn8642coin.com)
-- 🔍 **BscScan**: [View Verified Contract](https://bscscan.com)
-- 📄 **Whitepaper**: Available on official website
+
+- 🌐 Website: Official MNCOIN Website
+- 🔍 BscScan: View MNCOIN Token Contract
+- 📄 Whitepaper: Read the MNCOIN Whitepaper
+- 💻 GitHub: Official MNCOIN Repository
 
 ---
 
